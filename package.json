@@ -64,16 +64,16 @@
     "babel-plugin-minify-dead-code-elimination": "0.5.2",
     "babel-plugin-minify-guarded-expressions": "0.4.4",
     "cssnano": "8.0.1",
-    "grunt": "1.6.2",
+    "grunt": "1.6.3",
     "grunt-contrib-concat": "2.1.0",
     "grunt-posthtml": "0.5.2",
     "htmlnano": "3.3.2",
-    "postcss": "8.5.15",
+    "postcss": "8.5.35",
     "postcss-url": "10.1.4",
     "posthtml": "0.16.7",
     "posthtml-urls": "1.0.0",
     "webpack": "5.107.2",
-    "webpack-cli": "7.0.3"
+    "webpack-cli": "7.3.3"
   },
   "devDependencies": {
     "@babel/eslint-parser": "7.29.7",
@@ -106,6 +106,6 @@
     "stylelint": "16.26.1",
     "stylelint-config-standard": "39.0.1",
     "stylelint-no-unsupported-browser-features": "8.1.1",
-    "webpack-dev-server": "5.2.4"
+    "webpack-dev-server": "6.4.1"
   }
 }
